@@ -1,0 +1,6 @@
+fastapi
+mcp[cli]
+python-dotenv
+boto3
+aiohttp
+uvicorn
